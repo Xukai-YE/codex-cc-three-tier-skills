@@ -1,6 +1,6 @@
 ---
 name: cc-main-implement
-description: Use when a coding task is medium or high-risk and Claude Code should do the main implementation work. Pass -Tier to select model preference: medium uses Sonnet 4.6 first, high-risk uses Opus 4.6 first. Codex reviews, verifies, and applies only short follow-up patches.
+description: "Use when a coding task is medium or high-risk and Claude Code should do the main implementation work. Pass -Tier to select model preference: medium uses Sonnet 4.6 first, high-risk uses Opus 4.6 first. Codex reviews, verifies, and applies only short follow-up patches."
 ---
 
 # CC Main Implement
